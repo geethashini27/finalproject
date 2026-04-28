@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    background: #eef2f7;
+    margin: 0;
+}
+
+/* Container */
+.container {
+    width: 350px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #004080;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0066cc;
+}
+
+/* Links as buttons */
+.buttons a {
+    display: block;
+    background: #004080;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+    text-decoration: none;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+/* Success message */
+.success {
+    color: green;
+    margin-top: 10px;
+}
